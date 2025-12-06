@@ -1,0 +1,15 @@
+<!-- Logo -->
+<img src="C:\Users\gauta\Downloads\1000456157-removebg-preview.png" alt="CLASSIQ TEA Logo">
+
+<!-- Menu Images -->
+<img src="C:\Users\gauta\OneDrive\Pictures\Latte-recipe.jpg" alt="Latte">
+<img src="C:\Users\gauta\OneDrive\Pictures\hq720.jpg" alt="Espresso">
+<img src="C:\Users\gauta\OneDrive\Pictures\najib-kalil-621046-unsplash-e1552506643844-768x874.jpg" alt="Mint Tea">
+<img src="C:\Users\gauta\OneDrive\Pictures\IMG_7606-500x500.jpg" alt="CLASSIQ Coffee">
+<img src="C:\Users\gauta\OneDrive\Pictures\cup-coffee-with-latte-table_1295673-67154.jpg" alt="CLASSIQ Tea">
+<img src="C:\Users\gauta\OneDrive\Pictures\shutterstockRF264745514.jpg" alt="Chocolate Shake">
+
+<!-- Team Images -->
+<img src="C:\Users\gauta\OneDrive\Pictures\IMG_20251205_154040.png" alt="Founder Gautam Kumar">
+<img src="C:\Users\gauta\OneDrive\Pictures\IMG_20251205_154027.jpg" alt="CEO Shamshad Ahmad">
+<img src="C:\Users\gauta\Downloads\1765009635777.jpg" alt="Manager Ritika Singh">
